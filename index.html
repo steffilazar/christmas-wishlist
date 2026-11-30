@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Christmas Wishlist</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F7EBD6;--ink:#4a3a30;--red:#A92735;--green:#536B4F;--gold:#D9B65D;--brown:#8B6B52;--card:#FFF8EA;--line:#e3d1b2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{color-scheme:light}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .4 0 0 0 0 .3 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");color:var(--ink);font:500 19px/1.4 Caveat,"Bradley Hand","Segoe Script",cursive;overflow-x:hidden}
+.hand{font-family:"Dancing Script",Caveat,"Brush Script MT",cursive;font-weight:700}
+.defs{position:absolute;width:0;height:0}
+.defs *{fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.r{stroke:var(--red)}.g{stroke:var(--green)}.y{stroke:var(--gold)}.b{stroke:var(--brown)}
+.ic{width:56px;height:56px;display:block}
+.deco{position:absolute;pointer-events:none;opacity:.9}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;max-width:1040px;margin:0 auto;border-bottom:1.5px dashed var(--line)}
+.brand{display:flex;align-items:center;gap:8px;font-size:1.2rem;color:var(--red);line-height:1}
+.brand .ic{width:34px;height:34px}
+nav{display:flex;gap:6px;align-items:center}
+nav a{color:var(--ink);text-decoration:none;font-size:.9rem;padding:8px 10px}
+nav a:hover{color:var(--red)}
+button{font:inherit;cursor:pointer}
+.btn{border:1.5px solid var(--red);background:transparent;color:var(--red);border-radius:999px;padding:10px 18px;min-height:44px;font-weight:600}
+.btn.solid{background:var(--red);color:var(--paper)}
+.btn:hover{transform:rotate(-1deg)}
+:focus-visible{outline:2px dashed var(--green);outline-offset:3px}
+.hero{position:relative;width:calc(100% - 32px);max-width:760px;margin:22px auto 26px;padding:40px 24px 64px;text-align:center;background:var(--card);border:1.5px solid var(--red);border-radius:18px 26px 16px 28px}
+.hero::before{content:"";position:absolute;inset:7px;border:1.5px dashed var(--gold);border-radius:13px 21px 11px 23px;pointer-events:none}
+.hero h1{font-size:clamp(2.8rem,10vw,5rem);margin:0;color:var(--red);line-height:1}
+.hero p.sub{font-size:1.05rem;max-width:30em;margin:12px auto 0}
+.sign{font-size:1.5rem;color:var(--brown);margin-top:16px;transform:rotate(-1.5deg);line-height:1.2}
+.kick{font-size:1.7rem;color:var(--green);line-height:1.1}
+.ask{font-size:2rem;margin:18px 0 0;line-height:1.1;color:var(--ink)}
+.lets{font-size:1.35rem;margin:4px 0 0;color:var(--brown)}
+.hero .btn.solid{margin-top:16px;font-size:1.05rem;padding:12px 28px}
+.hero .a{top:20px;left:16px;width:54px;transform:rotate(-12deg)}
+.hero .b2{top:18px;right:18px;width:46px;transform:rotate(10deg)}
+.hero .c{top:96px;left:calc(50% + 150px);width:26px}
+.hero .e{bottom:12px;left:18px;width:52px;transform:rotate(-8deg)}
+@media(max-width:520px){.hero .d,.hero .e{width:40px}.hero .c{display:none}}
+.hero .d{bottom:12px;right:18px;width:50px;transform:rotate(6deg)}
+main{max-width:1040px;margin:0 auto;padding:0 16px 40px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;border:1.5px solid var(--red);border-radius:16px 12px 18px 12px;padding:14px 16px;background:var(--card);margin-bottom:22px}
+.stats{flex:1 1 240px}
+.stats .t{font-size:1.5rem;color:var(--green);line-height:1.1}
+.track{height:10px;border:1.5px solid var(--green);border-radius:99px;margin-top:6px;overflow:hidden}
+.fill{height:100%;background:var(--gold);width:0;transition:width .4s}
+.grid{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{position:relative;background:var(--card);border:1.5px solid var(--red);border-radius:14px 20px 14px 22px;padding:18px 16px 14px;display:flex;flex-direction:column;gap:6px}
+.card:nth-child(even){border-color:var(--green);border-radius:20px 14px 22px 14px}
+.card{transition:transform .2s}
+.card::before{content:"";position:absolute;top:-9px;left:50%;width:58px;height:17px;background:var(--gold);opacity:.5;transform:translateX(-50%) rotate(-3deg);border-radius:2px}
+.card:nth-child(even)::before{background:var(--green);transform:translateX(-50%) rotate(2.5deg)}
+.card:nth-child(3n+1){transform:rotate(-.6deg)}.card:nth-child(3n+2){transform:rotate(.5deg)}
+.card:hover{transform:rotate(0) translateY(-2px)}
+.card .row .ic{width:62px;height:62px;padding:6px;border-radius:50%;background:var(--paper);border:1.5px dashed var(--line);transform:rotate(-6deg)}
+.sect{font-size:2.1rem;color:var(--red);margin:6px 0 12px;text-align:center;line-height:1}
+.frow{display:flex;justify-content:center;gap:8px}.frow .ic{margin:0}
+.card h3{margin:0;font-size:1.65rem;line-height:1.1;color:var(--ink)}
+.card p{margin:0;font-size:.93rem}
+.row{display:flex;align-items:center;gap:12px}
+.tag{display:inline-block;font-size:.8rem;border:1.5px dashed var(--brown);border-radius:99px;padding:1px 10px;color:var(--brown);align-self:flex-start}
+.tag.dream{border-color:var(--red);color:var(--red)}.tag.want{border-color:var(--green);color:var(--green)}
+.card p.price{font-family:Caveat,"Bradley Hand",cursive;font-weight:700;font-size:1.45rem;color:var(--green);line-height:1}
+.card a{color:var(--red);font-size:.9rem;word-break:break-all}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.acts .btn{padding:6px 12px;min-height:44px;font-size:.85rem}
+.acts .ghost{border-color:var(--line);color:var(--brown)}
+.card.done{background:transparent;border-style:dashed}
+.card.done h3{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:1.5px}
+.card.done .ic{opacity:.45}
+.stamp{position:absolute;top:34px;right:14px;transform:rotate(9deg);border:2px solid var(--red);color:var(--red);border-radius:8px;padding:0 8px;font-size:1.3rem;line-height:1.3}
+.empty{text-align:center;padding:30px 10px;color:var(--brown);grid-column:1/-1}
+footer{position:relative;text-align:center;padding:30px 16px 36px;border-top:1.5px dashed var(--line);max-width:1040px;margin:0 auto}
+footer .ic{margin:0 auto 4px}
+footer .m{font-size:1.7rem;color:var(--red);margin:0}
+footer .s{font-size:1.2rem;color:var(--brown)}
+.modal{position:fixed;inset:0;background:rgba(60,40,30,.45);display:none;align-items:flex-end;justify-content:center;z-index:20;padding:0}
+.modal.open{display:flex}
+@media(min-width:600px){.modal{align-items:center;padding:20px}}
+form{background:var(--card);border:1.5px solid var(--red);border-radius:22px 22px 0 0;width:100%;max-width:460px;max-height:92vh;overflow:auto;padding:20px 18px calc(18px + env(safe-area-inset-bottom,0px))}
+@media(min-width:600px){form{border-radius:22px}}
+form h2{margin:0 0 8px;font-size:2rem;color:var(--red)}
+label{display:block;margin-top:10px;font-size:.9rem;color:var(--brown);font-weight:600}
+input,textarea,select{width:100%;font:inherit;font-size:18px;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:10px;padding:10px;margin-top:3px}
+input:focus,textarea:focus,select:focus{border-color:var(--green);outline:none}
+.err{color:var(--red);font-size:.85rem;min-height:1.2em;margin:4px 0 0}
+.fa{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+.bbtns{display:flex;flex-wrap:wrap;gap:8px}
+.note{font-size:1rem;color:var(--green);margin:8px 0 0}
+#sOut{margin-top:8px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" focusable="false"><defs>
+<symbol id="tree" viewBox="0 0 60 60"><path class="g" d="M30 13 21 27h6L15 41h30L33 27h6zM27 41v8h6v-8"/><path class="y" d="M30 4l1.8 4 4 .5-3 2.7.8 4L30 13l-3.6 2.2.8-4-3-2.7 4-.5z"/><circle class="r" cx="28" cy="33" r="1"/><circle class="r" cx="35" cy="37" r="1"/></symbol>
+<symbol id="gingerbread" viewBox="0 0 60 60"><circle class="b" cx="30" cy="14" r="8"/><path class="b" d="M23 21 9 26l2 7 12-2-3 12-3 8h9l4-6 4 6h9l-3-8-3-12 12 2 2-7-14-5"/><path class="r" d="M26 15q4 4 8 0M27 28l3 2 3-2v4l-3-2-3 2zM30 38v.1M30 43v.1"/></symbol>
+<symbol id="cane" viewBox="0 0 60 60"><path class="r" style="stroke-width:6" d="M40 52V16a9 9 0 0 0-18 0v3"/><path style="stroke:var(--card);stroke-width:5;stroke-dasharray:3 6" d="M40 52V16a9 9 0 0 0-18 0v3"/></symbol>
+<symbol id="bow" viewBox="0 0 60 60"><path class="r" d="M30 28C20 14 6 14 8 26c1 10 14 8 22 2zM30 28c10-14 24-14 22-2-1 10-14 8-22 2zM27 30l-8 20 6-3 3 6 3-17M33 30l8 20-6-3-3 6"/><circle class="r" cx="30" cy="28" r="3"/></symbol>
+<symbol id="stocking" viewBox="0 0 60 60"><path class="r" d="M20 14h20v22l9 9q4 6-3 8-6 1-9-5l-17-11z"/><path class="r" d="M18 8h24v6H18z"/><path class="g" d="M28 24v.1M33 29v.1M28 33v.1M38 36v.1"/></symbol>
+<symbol id="gift" viewBox="0 0 60 60"><path class="r" d="M12 26h36v24H12zM9 19h42v7H9zM30 19v31M30 19c-6-12-16-8-10 0M30 19c6-12 16-8 10 0"/></symbol>
+<symbol id="bell" viewBox="0 0 60 60"><path class="y" d="M30 14c-12 0-10 18-16 30h32c-6-12-4-30-16-30zM12 44h36"/><circle class="y" cx="30" cy="49" r="3"/><path class="r" d="M30 14c-6-5-8-9-3-9s3 5 3 9c0-4-1-9 3-9s3 4-3 9"/></symbol>
+<symbol id="holly" viewBox="0 0 60 60"><path class="g" d="M8 24 14 14l6 4 6-6 4 10-6 6-8-1-4 4zM28 36l6-6 9 2 5-6 5 8-5 7-8-1-4 5z"/><circle class="r" cx="17" cy="44" r="4"/><circle class="r" cx="26" cy="47" r="4"/><circle class="r" cx="21" cy="38" r="4"/></symbol>
+<symbol id="snowman" viewBox="0 0 60 60"><circle class="b" style="stroke:var(--brown)" cx="30" cy="20" r="9"/><circle class="b" cx="30" cy="42" r="13"/><path class="b" d="M22 12h16M25 12V5h10v7M21 36l-10-5M39 36l10-5"/><path class="r" d="M30 21l7 1.5M30 38v.1M30 44v.1"/></symbol>
+<symbol id="spark" viewBox="0 0 60 60"><path class="y" d="M30 4Q32 28 56 30 32 32 30 56 28 32 4 30 28 28 30 4z"/></symbol>
+<symbol id="lights" viewBox="0 0 120 30"><path class="b" d="M2 6Q30 30 60 12T118 8"/><circle class="y" cx="22" cy="18" r="3"/><circle class="r" cx="48" cy="19" r="3"/><circle class="y" cx="74" cy="15" r="3"/><circle class="g" cx="100" cy="11" r="3"/></symbol>
+</defs></svg>
+
+<header>
+  <div class="brand hand"><svg class="ic"><use href="#tree"/></svg><span>My Christmas Wishlist</span></div>
+  <nav><a href="#wishlist">Wishlist</a><button class="btn" id="navAdd">+ Wish</button></nav>
+</header>
+
+<section class="hero">
+  <svg class="deco a ic"><use href="#bow"/></svg>
+  <svg class="deco b2 ic"><use href="#spark"/></svg>
+  <svg class="deco c ic"><use href="#spark"/></svg>
+  <svg class="deco d ic"><use href="#snowman"/></svg>
+  <svg class="deco e ic"><use href="#gingerbread"/></svg>
+  <div class="kick hand">This year,</div>
+  <h1 class="hand">Santa’s coming!</h1>
+  <div class="kick hand">And he wants to buy you gifts!</div>
+  <p class="sub">He wants to know what would make your Christmas extra special.</p>
+  <p class="ask hand">What do you want for Christmas?</p>
+  <p class="lets hand">Make your little wishlist and let Santa know ♡</p>
+  <button class="btn solid" id="heroBtn">Make my wishlist</button>
+  <div class="sign hand">P.S. Santa promises to keep your wishlist a little secret.</div>
+</section>
+
+<main id="wishlist">
+  <h2 class="sect hand">Santa’s list so far</h2>
+  <div class="bar">
+    <div class="stats">
+      <div class="t hand" id="statText"></div>
+      <div class="track" role="progressbar" aria-label="Wishlist progress" id="prog" aria-valuemin="0" aria-valuemax="100"><div class="fill" id="fill"></div></div>
+    </div>
+    <div class="bbtns"><button class="btn solid" id="addBtn">+ Add a little wish</button><button class="btn" id="sendBtn">Send to Santa</button></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>
+  <div class="frow"><svg class="ic"><use href="#holly"/></svg><svg class="ic"><use href="#gift"/></svg><svg class="ic"><use href="#bell"/></svg></div>
+  <p class="m hand">May your days be merry and bright ♡</p>
+  <div class="s hand">Made with love</div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <form id="form" novalidate>
+    <h2 class="hand" id="mt">Add a little wish</h2>
+    <label for="fName">Gift name</label><input id="fName" maxlength="80" autocomplete="off">
+    <p class="err" id="err" role="alert"></p>
+    <label for="fDesc">Description</label><textarea id="fDesc" rows="2" maxlength="200"></textarea>
+    <label for="fPrice">Price</label><input id="fPrice" inputmode="decimal" placeholder="e.g. 25" maxlength="12">
+    <label for="fLink">Product link</label><input id="fLink" type="url" inputmode="url" placeholder="https://…">
+    <label for="fPri">Priority</label>
+    <select id="fPri"><option value="dream">Dream gift</option><option value="want">Really want</option><option value="little" selected>Little wish</option></select>
+    <div class="fa"><button type="button" class="btn" id="cancel">Cancel</button><button type="submit" class="btn solid">Save wish</button></div>
+  </form>
+</div>
+
+<div class="modal" id="smodal" role="dialog" aria-modal="true" aria-labelledby="st">
+  <form id="sform" novalidate>
+    <h2 class="hand" id="st">Send to Santa</h2>
+    <p>Tell Santa who this wishlist is from.</p>
+    <label for="sName">Your name</label><input id="sName" maxlength="60" autocomplete="name">
+    <p class="err" id="serr" role="alert"></p>
+    <p class="note hand" id="sdone"></p>
+    <textarea id="sOut" rows="6" readonly hidden></textarea>
+    <div class="fa"><button type="button" class="btn" id="sCancel">Close</button><button type="submit" class="btn solid" id="sGo">Send to Santa</button></div>
+  </form>
+</div>
+
+<script>
+(function(){
+var KEY="xmas-wishlist-v2",ICONS=["tree","gingerbread","cane","bow","stocking","gift","bell","holly","snowman"];
+var LABEL={dream:"Dream gift",want:"Really want",little:"Little wish"};
+var items=[],editId=null;
+function load(){try{var s=localStorage.getItem(KEY);if(s){var a=JSON.parse(s);if(Array.isArray(a))return a}}catch(e){}return null}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(items))}catch(e){}}
+items=load()||[];
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function safeLink(u){u=(u||"").trim();if(!u)return"";if(!/^https?:\/\//i.test(u))u="https://"+u;try{var x=new URL(u);return/^https?:$/.test(x.protocol)?x.href:""}catch(e){return""}}
+var grid=document.getElementById("grid");
+function render(){
+ var n=items.length,d=items.filter(function(i){return i.done}).length,pct=n?Math.round(d/n*100):0;
+ document.getElementById("statText").textContent=n+(n===1?" wish":" wishes")+" · "+d+" gifted · "+pct+"% done";
+ document.getElementById("fill").style.width=pct+"%";
+ document.getElementById("prog").setAttribute("aria-valuenow",pct);
+ if(!n){grid.innerHTML='<div class="empty hand" style="font-size:1.6rem">Your list is empty. Add your first little wish!</div>';return}
+ grid.innerHTML=items.map(function(i){
+  var l=safeLink(i.link);
+  return '<article class="card'+(i.done?' done':'')+'" data-id="'+i.id+'">'+
+  (i.done?'<div class="stamp hand">Santa got this</div>':'')+
+  '<div class="row"><svg class="ic" aria-hidden="true"><use href="#'+esc(i.icon)+'"/></svg><span class="tag '+esc(i.pri)+'">'+LABEL[i.pri]+'</span></div>'+
+  '<h3 class="hand">'+esc(i.name)+'</h3>'+
+  (i.desc?'<p>'+esc(i.desc)+'</p>':'')+
+  (i.price?'<p class="price">$'+esc(i.price)+'</p>':'')+
+  (l?'<a href="'+esc(l)+'" target="_blank" rel="noopener noreferrer">View product</a>':'')+
+  '<div class="acts"><button class="btn" data-a="done">'+(i.done?'Undo gifted':'Mark as purchased')+'</button>'+
+  '<button class="btn ghost" data-a="edit">Edit</button><button class="btn ghost" data-a="del">Delete</button></div></article>'}).join("");
+}
+grid.addEventListener("click",function(e){
+ var b=e.target.closest("button[data-a]");if(!b)return;
+ var id=+b.closest(".card").dataset.id,it=items.filter(function(x){return x.id===id})[0],a=b.dataset.a;
+ if(a==="done"){it.done=!it.done;save();render()}
+ else if(a==="edit")openModal(it);
+ else if(a==="del"){
+  if(b.dataset.armed){items=items.filter(function(x){return x.id!==id});save();render()}
+  else{b.dataset.armed="1";b.textContent="Sure? Tap again";setTimeout(function(){if(b.isConnected){delete b.dataset.armed;b.textContent="Delete"}},3000)}}
+});
+var modal=document.getElementById("modal"),f={n:fName,d:fDesc,p:fPrice,l:fLink,r:fPri},err=document.getElementById("err"),opener=null;
+function openModal(it){
+ editId=it?it.id:null;opener=document.activeElement;
+ document.getElementById("mt").textContent=it?"Edit wish":"Add a little wish";
+ f.n.value=it?it.name:"";f.d.value=it?it.desc:"";f.p.value=it?it.price:"";f.l.value=it?it.link:"";f.r.value=it?it.pri:"little";
+ err.textContent="";modal.classList.add("open");setTimeout(function(){f.n.focus()},30);
+}
+function closeModal(){modal.classList.remove("open");if(opener&&opener.focus)opener.focus()}
+document.getElementById("addBtn").onclick=function(){openModal()};
+document.getElementById("navAdd").onclick=function(){openModal()};
+document.getElementById("heroBtn").onclick=function(){openModal()};
+document.getElementById("cancel").onclick=closeModal;
+modal.addEventListener("click",function(e){if(e.target===modal)closeModal()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&modal.classList.contains("open"))closeModal()});
+document.getElementById("form").addEventListener("submit",function(e){
+ e.preventDefault();
+ var name=f.n.value.trim();
+ if(!name){err.textContent="Please give your wish a name.";f.n.focus();return}
+ var data={name:name,desc:f.d.value.trim(),price:f.p.value.replace(/[^0-9.,]/g,""),link:f.l.value.trim(),pri:f.r.value};
+ if(editId){var it=items.filter(function(x){return x.id===editId})[0];for(var k in data)it[k]=data[k]}
+ else{data.id=Date.now();data.icon=ICONS[Math.floor(Math.random()*ICONS.length)];data.done=false;items.unshift(data)}
+ save();render();closeModal();
+});
+/* ---- Send to Santa ----
+   Fill in FORM.action and the two entry keys to receive lists in Google Forms/Sheets.
+   Leave action empty and the list is shown for copying instead. */
+var FORM={action:"https://docs.google.com/forms/d/e/1FAIpQLSeF1a4iNfL0EpBvH39O2WRT6u3vrQ2dvT8QPOp5ugNxfuoE0Q/formResponse",nameKey:"entry.2058954449",wishKey:"entry.285096131"};
+var sm=document.getElementById("smodal"),sName=document.getElementById("sName"),sErr=document.getElementById("serr"),sDone=document.getElementById("sdone"),sOut=document.getElementById("sOut"),sGo=document.getElementById("sGo");
+function listText(){return items.map(function(i,n){return (n+1)+". "+i.name+(i.price?" ($"+i.price+")":"")+" ["+LABEL[i.pri]+"]"+(i.desc?" - "+i.desc:"")+(safeLink(i.link)?" "+safeLink(i.link):"")+(i.done?" (already gifted)":"")}).join("\n")}
+function openSend(){opener=document.activeElement;sErr.textContent="";sDone.textContent="";sOut.hidden=true;sGo.hidden=false;sm.classList.add("open");setTimeout(function(){sName.focus()},30)}
+function closeSend(){sm.classList.remove("open");if(opener&&opener.focus)opener.focus()}
+document.getElementById("sendBtn").onclick=openSend;
+document.getElementById("sCancel").onclick=closeSend;
+sm.addEventListener("click",function(e){if(e.target===sm)closeSend()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&sm.classList.contains("open"))closeSend()});
+function fallback(text){sOut.value="From "+sName.value.trim()+":\n"+text;sOut.hidden=false;try{sOut.select();navigator.clipboard.writeText(sOut.value)}catch(e){}sDone.textContent="Copy this list and send it to whoever shared this page ♡"}
+document.getElementById("sform").addEventListener("submit",function(e){
+ e.preventDefault();
+ var nm=sName.value.trim();
+ if(!nm){sErr.textContent="Please tell Santa your name.";sName.focus();return}
+ if(!items.length){sErr.textContent="Add at least one wish first.";return}
+ sErr.textContent="";
+ var text=listText();
+ if(!FORM.action){fallback(text);return}
+ var body=new URLSearchParams();body.append(FORM.nameKey,nm);body.append(FORM.wishKey,text);
+ sGo.disabled=true;
+ fetch(FORM.action,{method:"POST",mode:"no-cors",body:body}).then(function(){sDone.textContent="Sent! Santa has your list ♡";sGo.hidden=true}).catch(function(){fallback(text)}).then(function(){sGo.disabled=false});
+});
+render();
+})();
+</script>
+</body>
+</html>
