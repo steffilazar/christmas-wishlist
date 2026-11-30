@@ -203,7 +203,7 @@ function render(){
   '<div class="row"><svg class="ic" aria-hidden="true"><use href="#'+esc(i.icon)+'"/></svg><span class="tag '+esc(i.pri)+'">'+LABEL[i.pri]+'</span></div>'+
   '<h3 class="hand">'+esc(i.name)+'</h3>'+
   (i.desc?'<p>'+esc(i.desc)+'</p>':'')+
-  (i.price?'<p class="price">$'+esc(i.price)+'</p>':'')+
+  (i.price?'<p class="price">₹'+esc(i.price)+'</p>':'')+
   (l?'<a href="'+esc(l)+'" target="_blank" rel="noopener noreferrer">View product</a>':'')+
   '<div class="acts"><button class="btn" data-a="done">'+(i.done?'Undo gifted':'Mark as purchased')+'</button>'+
   '<button class="btn ghost" data-a="edit">Edit</button><button class="btn ghost" data-a="del">Delete</button></div></article>'}).join("");
@@ -245,7 +245,7 @@ document.getElementById("form").addEventListener("submit",function(e){
    Leave action empty and the list is shown for copying instead. */
 var FORM={action:"https://docs.google.com/forms/d/e/1FAIpQLSeF1a4iNfL0EpBvH39O2WRT6u3vrQ2dvT8QPOp5ugNxfuoE0Q/formResponse",nameKey:"entry.2058954449",wishKey:"entry.285096131"};
 var sm=document.getElementById("smodal"),sName=document.getElementById("sName"),sErr=document.getElementById("serr"),sDone=document.getElementById("sdone"),sOut=document.getElementById("sOut"),sGo=document.getElementById("sGo");
-function listText(){return items.map(function(i,n){return (n+1)+". "+i.name+(i.price?" ($"+i.price+")":"")+" ["+LABEL[i.pri]+"]"+(i.desc?" - "+i.desc:"")+(safeLink(i.link)?" "+safeLink(i.link):"")+(i.done?" (already gifted)":"")}).join("\n")}
+function listText(){return items.map(function(i,n){return (n+1)+". "+i.name+(i.price?" (₹"+i.price+")":"")+" ["+LABEL[i.pri]+"]"+(i.desc?" - "+i.desc:"")+(safeLink(i.link)?" "+safeLink(i.link):"")+(i.done?" (already gifted)":"")}).join("\n")}
 function openSend(){opener=document.activeElement;sErr.textContent="";sDone.textContent="";sOut.hidden=true;sGo.hidden=false;sm.classList.add("open");setTimeout(function(){sName.focus()},30)}
 function closeSend(){sm.classList.remove("open");if(opener&&opener.focus)opener.focus()}
 document.getElementById("sendBtn").onclick=openSend;
